@@ -2,6 +2,16 @@
 
 A native Android scorekeeping app for **Trešeta** (Italian: *Tresette*), built with **Kotlin** and **Jetpack Compose**. Designed to replace pen-and-paper scoring with fast, error-proof round entry, automatic tie-breaking, and custom playing-card visuals inspired by classic Triestine decks.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/scorepad-navy.png" alt="Trešeta scorepad — Triestine Navy theme" width="250" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/scorepad-emerald.png" alt="Trešeta scorepad — Emerald Felt theme" width="250" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/victory.png" alt="Trešeta victory screen with automatic tie-breaker" width="250" />
+</p>
+
 ## Features
 
 - **11-Point Round Validation** — Game points (*punti*) for **MI** and **VI** are linked so their sum always equals 11, preventing accidental miscalculations before saving a round.
